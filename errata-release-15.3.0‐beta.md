@@ -21,9 +21,7 @@ Finally build the typed models with ModelsBuilder. <br>
 _**Otherwise you will get an compile time error regarding `'Umbraco.Cms.Web.Common.PublishedModels.SimplePage'` when you use the following markup.**_
 
 ## CSS & HTLM
-
-Place the Datatype "wysiwg65_BlockGrid" on a document type and create a new content node. You should see the new Block Grid view in the backoffice!
-
+In your IDE (e.g. Visual Studio) you should find the file `\Views\SimplePage.cshtml` which will not do much in its initial state.
 An example markup for the page could be:
 ```html
 @using Umbraco.Cms.Web.Common.PublishedModels;
@@ -71,6 +69,9 @@ An example markup for the page could be:
 </body>
 </html>
 ```
+
+Currently the _**Crop Alias**_ Dropdown on the **_Picture with Crop_** Block Grid element is configured with data type _**wysiwg65_CropNames**_ and correspond with the crops defined on data type _**wysiwg65_ImageMediaPicker**_. You can change the values and add more crops.
+There is a known issue with Original [none] option, as it will be rendered only in backoffice.
 
 The referenced customblockgrid.min.css could be extracted from the backoffice data type:
 ![Screenshot: wysiwg65_BlockGrid data type](https://github.com/idseefeld/Wysiwg.Umbraco.Community.Extensions/blob/0e2b927b120908aee72b9adfde5641f0be680f19/docs/screenshots/blockgrid-css.jpg)
