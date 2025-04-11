@@ -62,7 +62,7 @@ An example markup for the page could be:
         @await Html.GetBlockGridHtmlAsync(Model.Grid)
 
         <footer>
-            <a href="/umbraco" target="_blank">BO</a>
+            <a href="/umbraco" target="_blank">backoffice</a>
         </footer>
 
     </div>
