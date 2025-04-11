@@ -13,10 +13,11 @@ Now go to the settings section of the backoffice and you should find new Documen
 
 ![Screenshot: document and data types](https://github.com/idseefeld/Wysiwg.Umbraco.Community.Extensions/blob/0e2b927b120908aee72b9adfde5641f0be680f19/docs/screenshots/doc-data-types.jpg)
 
-Before you proceed in your IDE, you should create a "**_Simple Page_**" document type with template with.
-Add property "**_Grid_**", select property editor "**_Block Grid_**" and configuration "**_wysiwg65_BlockGrid_**".
-Finally build the typed models with ModelsBuilder. 
+Before you proceed in your IDE, you should create a "**_Simple Page_**" document type with template with.<br>
+Add property "**_Grid_**", select property editor "**_Block Grid_**" and configuration "**_wysiwg65_BlockGrid_**". Choose Label above in the appearance section.<br>
+Allow the page at root.
 
+Finally build the typed models with ModelsBuilder. <br>
 _**Otherwise you will get an compile time error regarding `'Umbraco.Cms.Web.Common.PublishedModels.SimplePage'` when you use the following markup.**_
 
 ## CSS & HTLM
