@@ -11,7 +11,7 @@ Currently you need to manually setup the Block Grid views in the backoffice. Thi
 ![Screenshot: swagger dashboard](https://github.com/idseefeld/Wysiwg.Umbraco.Community.Extensions/blob/0e2b927b120908aee72b9adfde5641f0be680f19/docs/screenshots/swagger-install.jpg)
 
 Now go to the settings section of the backoffice and you should find new Document and Data types:
-![Screenshot: document and data types](docs/screenshots/doc-data-types.jpg)
+![Screenshot: document and data types](https://github.com/idseefeld/Wysiwg.Umbraco.Community.Extensions/blob/0e2b927b120908aee72b9adfde5641f0be680f19/docs/screenshots/doc-data-types.jpg)
 
 Before you proceed in your IDE, you should create the page model with ModelsBuilder. 
 
@@ -70,6 +70,6 @@ An example markup for the page could be:
 ```
 
 The referenced customblockgrid.min.css could be extracted from the backoffice data type:
-![Screenshot: wysiwg65_BlockGrid data type](docs/screenshots/blockgrid-css.jpg)
+![Screenshot: wysiwg65_BlockGrid data type](https://github.com/idseefeld/Wysiwg.Umbraco.Community.Extensions/blob/0e2b927b120908aee72b9adfde5641f0be680f19/docs/screenshots/blockgrid-css.jpg)
 
 Just click the [Link to default layout stylesheet]() and copy the content into file `wwwroot/styles/customblockgrid.min.css`.
