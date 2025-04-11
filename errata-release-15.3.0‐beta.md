@@ -6,16 +6,18 @@ Add the package to an existing Umbraco website (v15+) from nuget:
 
 `dotnet add package Umbraco.Community.wysiwgUmbracoCommunityExtensions`
 
-Currently you need to manually setup the Block Grid views in the backoffice. This will be automated in a future release: While debuging your website call /umbraco/swagger and choose from the dropdown *wysiwgUmbraco Community Extensions Backoffice API*, authorize (in the popup leave client_secret blank) and click *Try it out* and _**Execute**_ buttons in the install panel. This should respond with status 200: "Installed"
-
+Currently you need to manually setup the Block Grid views in the backoffice. This will be automated in a future release: While debuging your website call /umbraco/swagger and choose from the dropdown *wysiwgUmbraco Community Extensions Backoffice API*, authorize (in the popup leave client_secret blank) and click *Try it out* and _**Execute**_ buttons in the install panel. This should respond with status 200: "Installed"<br>
 ![Screenshot: swagger dashboard](https://github.com/idseefeld/Wysiwg.Umbraco.Community.Extensions/blob/0e2b927b120908aee72b9adfde5641f0be680f19/docs/screenshots/swagger-install.jpg)
 
-Now go to the settings section of the backoffice and you should find new Document and Data types:
+Now go to the settings section of the backoffice and you should find new Document and Data types:<br>
+
 ![Screenshot: document and data types](https://github.com/idseefeld/Wysiwg.Umbraco.Community.Extensions/blob/0e2b927b120908aee72b9adfde5641f0be680f19/docs/screenshots/doc-data-types.jpg)
 
-Before you proceed in your IDE, you should create the page model with ModelsBuilder. 
+Before you proceed in your IDE, you should create a "**_Simple Page_**" document type with template with.
+Add property "**_Grid_**", select property editor "**_Block Grid_**" and configuration "**_wysiwg65_BlockGrid_**".
+Finally build the typed models with ModelsBuilder. 
 
-_**Otherwise you will get an complie time error regarding `'Umbraco.Cms.Web.Common.PublishedModels.SimplePage'` when you use the following markup.**_
+_**Otherwise you will get an compile time error regarding `'Umbraco.Cms.Web.Common.PublishedModels.SimplePage'` when you use the following markup.**_
 
 ## CSS & HTLM
 
