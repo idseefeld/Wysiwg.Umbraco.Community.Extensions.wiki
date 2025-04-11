@@ -8,10 +8,10 @@ Add the package to an existing Umbraco website (v15+) from nuget:
 
 Currently you need to manually setup the Block Grid views in the backoffice. This will be automated in a future release: While debuging your website call /umbraco/swagger and choose from the dropdown *wysiwgUmbraco Community Extensions Backoffice API*, authorize (in the popup leave client_secret blank) and click *Try it out* and _**Execute**_ buttons in the install panel. This should respond with status 200: "Installed"
 
-![Screenshot: swagger dashboard](../docs/screenshots/swagger-install.jpg)
+![Screenshot: swagger dashboard](docs/screenshots/swagger-install.jpg)
 
 Now go to the settings section of the backoffice and you should find new Document and Data types:
-![Screenshot: document and data types](../docs/screenshots/doc-data-types.jpg)
+![Screenshot: document and data types](docs/screenshots/doc-data-types.jpg)
 
 Before you proceed in your IDE, you should create the page model with ModelsBuilder. 
 
@@ -70,6 +70,6 @@ An example markup for the page could be:
 ```
 
 The referenced customblockgrid.min.css could be extracted from the backoffice data type:
-![Screenshot: wysiwg65_BlockGrid data type](../docs/screenshots/blockgrid-css.jpg)
+![Screenshot: wysiwg65_BlockGrid data type](docs/screenshots/blockgrid-css.jpg)
 
 Just click the [Link to default layout stylesheet]() and copy the content into file `wwwroot/styles/customblockgrid.min.css`.
