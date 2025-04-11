@@ -8,7 +8,7 @@ Add the package to an existing Umbraco website (v15+) from nuget:
 
 Currently you need to manually setup the Block Grid views in the backoffice. This will be automated in a future release: While debuging your website call /umbraco/swagger and choose from the dropdown *wysiwgUmbraco Community Extensions Backoffice API*, authorize (in the popup leave client_secret blank) and click *Try it out* and _**Execute**_ buttons in the install panel. This should respond with status 200: "Installed"
 
-![Screenshot: swagger dashboard](/idseefeld/Wysiwg.Umbraco.Community.Extensions/docs/screenshots/swagger-install.jpg)
+![Screenshot: swagger dashboard](https://github.com/idseefeld/Wysiwg.Umbraco.Community.Extensions/docs/screenshots/swagger-install.jpg)
 
 Now go to the settings section of the backoffice and you should find new Document and Data types:
 ![Screenshot: document and data types](docs/screenshots/doc-data-types.jpg)
