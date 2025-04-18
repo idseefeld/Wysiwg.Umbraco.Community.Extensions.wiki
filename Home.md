@@ -1,4 +1,7 @@
 # Welcome to the Wysiwg.Umbraco.Community.Extensions wiki!
+![BOvsFrontend-v2](https://github.com/user-attachments/assets/16674277-1a42-414a-a100-62b32811ac50)
+
 ## Errata
 In release 15.3.0-beta the setup instructions are not complete! <br>
 [Read the updated version here.](https://github.com/idseefeld/Wysiwg.Umbraco.Community.Extensions/wiki/errata-release-15.3.0%E2%80%90beta)
+![BOvsFrontend-v2](https://github.com/user-attachments/assets/16674277-1a42-414a-a100-62b32811ac50)
