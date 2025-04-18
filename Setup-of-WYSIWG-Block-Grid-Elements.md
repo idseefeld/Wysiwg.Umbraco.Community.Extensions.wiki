@@ -79,3 +79,4 @@ The referenced customblockgrid.min.css could be extracted from the backoffice da
 
 Just click the [Link to default layout stylesheet]() and copy the content into file `wwwroot/styles/customblockgrid.min.css`.
 
+Read more about [CSS variables](./CSS-Variables).
