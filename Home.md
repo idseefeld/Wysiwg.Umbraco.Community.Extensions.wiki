@@ -2,6 +2,7 @@
 ![BOvsFrontend-v2](https://github.com/user-attachments/assets/16674277-1a42-414a-a100-62b32811ac50)
 
 1. [Setup of WYSIWG Block Grid Elements](./Setup-of-WYSIWG-Block-Grid-Elements)
+2. [CSS Variables](./CSS-Variables)
 
 ## Errata
 In release 15.3.0-beta the setup instructions are not complete! <br>
