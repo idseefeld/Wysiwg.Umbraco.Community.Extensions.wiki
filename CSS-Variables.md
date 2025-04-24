@@ -27,7 +27,7 @@ Web components as they are used in these examples protect their styles. But CSS 
 
 ## Video Demo
 
-For my Demo I have used a little bit more css for the frontend:
+For my [Demo](https://youtu.be/myfRycBckF8) I have used a little bit more css for the frontend:
 ```
 * {
     --wysiwg-line-height-28: 28px;
