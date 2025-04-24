@@ -4,6 +4,9 @@
 1. [Setup of WYSIWG Block Grid Elements](./Setup-of-WYSIWG-Block-Grid-Elements)
 2. [CSS Variables](./CSS-Variables)
 
+## Video Demo
+[Watch a demonstration on YouTube](https://youtu.be/myfRycBckF8)
+
 ## Errata
 In release 15.3.0-beta the setup instructions are not complete! <br>
 [Read the updated version here.](https://github.com/idseefeld/Wysiwg.Umbraco.Community.Extensions/wiki/errata-release-15.3.0%E2%80%90beta)
