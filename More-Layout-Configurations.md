@@ -54,4 +54,4 @@ If you really need more layout configurations you can add a partial view `[YOUR_
 </div>
 ```
 
-Within the `for`-loop you can increase the maximum to your needs.
+Within the `for`-loop in line 12 you can increase the maximum to your needs.
