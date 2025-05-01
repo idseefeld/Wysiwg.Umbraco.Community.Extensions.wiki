@@ -17,7 +17,7 @@ Now you should find new Document and Data types:
 
 ![doc-data-types](https://github.com/user-attachments/assets/9e7bd020-91f1-42bf-ab33-a70d940dbb4b)
 
-
+Finally create a document type with template, name it **_Simple Page_** and add a property named _**Grid**_. Enable **_Vary by Culture_** even if you do not support multiple languages. Otherwise you have to disable **_Vary by Culture_** for the three Wysiwg65_Content Elements > Block Elements: Headline, Paragraph and Cropped Picture<br>
 Before you proceed in your IDE, you should create the page model with ModelsBuilder. 
 
 _**Otherwise you will get an complie time error regarding `'Umbraco.Cms.Web.Common.PublishedModels.SimplePage'` when you use the following markup.**_
