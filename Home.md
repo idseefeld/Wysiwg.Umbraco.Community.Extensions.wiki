@@ -1,4 +1,11 @@
 # Welcome to the Wysiwg.Umbraco.Community.Extensions wiki!
+This package is my approach to get into the new backoffice "_**[Bellissima](https://docs.umbraco.com/umbraco-cms/customizing/project-bellissima)**_".
+Indeed it is overwhelming as a lot of new technologies are involved.
+
+During my exploration I found another approach by [Rick Butterfield](https://github.com/rickbutterfield) and his package [BlockPreview](https://github.com/rickbutterfield/BlockPreview). BlockPreview reuses the Razor views for the frontend rendering in the backoffice.
+
+Currently I am not sure how much time I shall invest into my approach and where the advantages might be. I definitely like the idea of reused modules as we all have not the time and technical skills to to do a job twice and keep it up to date. Therefore I like to proceed with another approach. I shall build a solution which will reuse the backoffice web components in the frontend. This gives developers with focus on frontend technologies the opportunity to stick with their tech stack. May be this will enable a new way of editing directly in the frontend - ideally in place.
+
 ![BOvsFrontend-v2](https://github.com/user-attachments/assets/16674277-1a42-414a-a100-62b32811ac50)
 
 1. [Setup of WYSIWG Block Grid Elements](./Setup-of-WYSIWG-Block-Grid-Elements)
