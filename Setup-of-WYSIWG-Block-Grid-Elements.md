@@ -43,7 +43,7 @@ An example markup for the page could be:
 
     <link rel="shortcut icon" type="image/png" href="/favicon.png" />
 
-    <link href="~/styles/customblockgrid.min.css" rel="stylesheet" />
+    <link href="~/styles/wysiwyg-blockgrid.min.css" rel="stylesheet" />
 
     <style>
         figure{
