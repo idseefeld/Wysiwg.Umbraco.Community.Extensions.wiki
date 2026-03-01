@@ -76,6 +76,6 @@ An example markup for the page could be:
 
 The referenced `~/styles/wysiwyg-blockgrid.min.css` is already installed and linked to data type:
 ![blockgrid-css](https://github.com/user-attachments/assets/11db4912-d807-4f27-8348-0164fb98407e)
-_In the screenshot you still see the previous name `wysiwyg-blockgrid.min.css`._
+_In the screenshot you still see the previous name `/wwwroot/styles/customblockgrid.min.css`._
 
 Read more about [CSS variables](./CSS-Variables).
