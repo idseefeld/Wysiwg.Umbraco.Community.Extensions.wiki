@@ -74,9 +74,8 @@ An example markup for the page could be:
 </html>
 ```
 
-The referenced customblockgrid.min.css could be extracted from the backoffice data type:
+The referenced `~/styles/wysiwyg-blockgrid.min.css` is already installed and linked to data type:
 ![blockgrid-css](https://github.com/user-attachments/assets/11db4912-d807-4f27-8348-0164fb98407e)
-
-Just click the [Link to default layout stylesheet]() and copy the content into file `wwwroot/styles/customblockgrid.min.css`.
+_In the screenshot you still see the previous name `wysiwyg-blockgrid.min.css`._
 
 Read more about [CSS variables](./CSS-Variables).
