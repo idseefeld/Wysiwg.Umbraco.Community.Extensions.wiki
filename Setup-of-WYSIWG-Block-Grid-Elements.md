@@ -10,7 +10,16 @@ Add the package to an existing Umbraco website (v15+) from nuget:
 
 Start (Debug) the website and login to the backoffice. Go to the settings section and you should find a new dashboard **_WYSIWG_**.
 
-![wysiwg-dashboard](https://github.com/user-attachments/assets/1140123e-41f4-4951-b9e4-b150ca2821e9)
+### Version 17+
+
+A new option allows you to enable or disable culture variants for BlockGrid elements. Document types with the BlockGrid should vary by culture and the grid property itself should be shared across cultures to enable the same structure. 
+
+![wysiwg-dashboard v17](https://github.com/user-attachments/assets/7ca37639-be02-4722-bbdc-59bad677089a)
+
+
+### Version 15+
+
+![wysiwg-dashboard v15](https://github.com/user-attachments/assets/1140123e-41f4-4951-b9e4-b150ca2821e9)
 
 Setup WYSIWG by clicking the button, wait until the success notification and refresh the page.<br>
 Now you should find new Document and Data types: 
